@@ -1,0 +1,6 @@
+
+# CodeFence local audit state -- never commit this (may contain task descriptions, scan history)
+.codefence/audit.sqlite3
+.codefence/audit.sqlite3-journal
+.codefence/audit.sqlite3-wal
+.codefence/audit.sqlite3-shm
